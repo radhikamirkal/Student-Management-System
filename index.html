@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student management system</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Student Portal</h1>
+    <div class="search-bar">
+        <input type="text" id="search" placeholder="Search">
+        <button onclick="handleSearch()">Search</button>
+    </div>
+
+    <div class="button-section">
+        <button onclick="sortAZ()">Sort A→Z</button>
+        <button onclick="sortZA()">Sort Z→A</button>
+        <button onclick="sortByMarks()">Sort By Marks</button>
+        <button onclick="sortByPassing()">Sort By Passing</button>
+        <button onclick="sortByClass()">Sort By Class</button>
+        <button onclick="sortByGender()">Sort By Gender</button>
+
+    </div>
+
+    <div id="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Gender</th>
+                    <th>Class</th>
+                    <th>Marks</th>
+                    <th>Passing</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
